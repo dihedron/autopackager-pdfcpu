@@ -3,3 +3,7 @@
 *.rpm
 *.apk
 pdfcpu*/
+*.tar.gz
+*.part
+pkgroot/
+bin/

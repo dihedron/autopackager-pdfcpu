@@ -1,4 +1,4 @@
-# fpm-pdfcpu
+# autopackager-pdfcpu
 
 A simple Makefile to create `.deb` and `.rpm` packages of the upstream pdfcpu utility.
 
